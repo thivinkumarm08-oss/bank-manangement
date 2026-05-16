@@ -1,0 +1,99 @@
+========================================
+        BANK MANAGEMENT SYSTEM
+========================================
+1. Create Account
+2. Deposit Amount
+3. Withdraw Amount
+4. Balance Enquiry
+5. Display All Accounts
+6. Search Account
+7. Exit
+Enter Your Choice : 1
+
+Enter Account Number : 1001
+Enter Customer Name  : Arun Kumar
+Enter Initial Balance : 10000
+
+Account Created Successfully!
+
+========================================
+        BANK MANAGEMENT SYSTEM
+========================================
+1. Create Account
+2. Deposit Amount
+3. Withdraw Amount
+4. Balance Enquiry
+5. Display All Accounts
+6. Search Account
+7. Exit
+Enter Your Choice : 2
+
+Enter Account Number : 1001
+Enter Deposit Amount : 5000
+
+Amount Deposited Successfully!
+
+========================================
+        BANK MANAGEMENT SYSTEM
+========================================
+1. Create Account
+2. Deposit Amount
+3. Withdraw Amount
+4. Balance Enquiry
+5. Display All Accounts
+6. Search Account
+7. Exit
+Enter Your Choice : 3
+
+Enter Account Number : 1001
+Enter Withdrawal Amount : 2000
+
+Withdrawal Successful!
+
+========================================
+        BANK MANAGEMENT SYSTEM
+========================================
+1. Create Account
+2. Deposit Amount
+3. Withdraw Amount
+4. Balance Enquiry
+5. Display All Accounts
+6. Search Account
+7. Exit
+Enter Your Choice : 4
+
+Enter Account Number : 1001
+
+Current Balance : 13000
+
+========================================
+        BANK MANAGEMENT SYSTEM
+========================================
+1. Create Account
+2. Deposit Amount
+3. Withdraw Amount
+4. Balance Enquiry
+5. Display All Accounts
+6. Search Account
+7. Exit
+Enter Your Choice : 5
+
+Account Number : 1001
+Customer Name  : Arun Kumar
+Balance        : 13000
+
+----------------------------------------
+
+========================================
+        BANK MANAGEMENT SYSTEM
+========================================
+1. Create Account
+2. Deposit Amount
+3. Withdraw Amount
+4. Balance Enquiry
+5. Display All Accounts
+6. Search Account
+7. Exit
+Enter Your Choice : 7
+
+Thank You for Using Bank Management System!
